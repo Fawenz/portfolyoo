@@ -500,9 +500,11 @@ section {
     transform: translateY(-3px);
 }
 
-.skill-item i {
+.skill-item i,
+.skill-item svg {
     font-size: 1.2rem;
     color: #a855f7;
+    flex-shrink: 0;
 }
 
 /* Portfolio Section */
