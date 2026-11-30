@@ -33,8 +33,10 @@
             <ul class="nav-links">
                 <li><a href="index.html#home">Ana Sayfa</a></li>
                 <li><a href="about.html">Hakkımda</a></li>
-                <li><a href="index.html#portfolio">Portfolyo</a></li>
-                <li><a href="index.html#references">Referanslar</a></li>
+                <li><a href="index.html#services">Hizmetler</a></li>
+                <li><a href="projects.html">Portfolyo</a></li>
+                <li><a href="index.html#process">Süreç</a></li>
+                <li><a href="index.html#faq">S.S.S</a></li>
                 <li><a href="index.html#contact">İletişim</a></li>
             </ul>
             <a href="index.html#contact" class="btn btn-primary">Bana Ulaşın</a>
@@ -50,8 +52,10 @@
         <ul class="mobile-nav-links">
             <li><a href="index.html#home">Ana Sayfa</a></li>
             <li><a href="about.html">Hakkımda</a></li>
-            <li><a href="index.html#portfolio">Portfolyo</a></li>
-            <li><a href="index.html#references">Referanslar</a></li>
+            <li><a href="index.html#services">Hizmetler</a></li>
+            <li><a href="projects.html">Portfolyo</a></li>
+            <li><a href="index.html#process">Süreç</a></li>
+            <li><a href="index.html#faq">S.S.S</a></li>
             <li><a href="index.html#contact">İletişim</a></li>
         </ul>
     </div>
@@ -74,10 +78,18 @@
     <!-- All Projects Section -->
     <section id="portfolio" class="portfolio" style="padding-top: 50px;">
         <div class="container">
+            <!-- Category Filters -->
+            <div class="portfolio-filters reveal">
+                <button class="filter-btn active" data-filter="all">Tüm Projeler</button>
+                <button class="filter-btn" data-filter="app">Web Uygulamaları</button>
+                <button class="filter-btn" data-filter="web">Kurumsal Siteler</button>
+                <button class="filter-btn" data-filter="tech">Teknoloji & SaaS</button>
+            </div>
+
             <div class="portfolio-grid">
                 
                 <!-- Project 1: 808Grid -->
-                <div class="project-card glass-panel reveal">
+                <div class="project-card glass-panel reveal" data-category="app">
                     <div class="project-image">
                         <img src="assets/images/808grid.png" alt="808Grid">
                         <div class="project-overlay">
@@ -97,7 +109,7 @@
                 </div>
                 
                 <!-- Project 2: Kula Tanıtım -->
-                <div class="project-card glass-panel reveal" style="transition-delay: 0.1s">
+                <div class="project-card glass-panel reveal" data-category="web" style="transition-delay: 0.1s">
                     <div class="project-image">
                         <img src="assets/images/kulatanitim.png" alt="Kula Tanıtım">
                         <div class="project-overlay">
@@ -117,7 +129,7 @@
                 </div>
 
                 <!-- Project 3: Highflux -->
-                <div class="project-card glass-panel reveal" style="transition-delay: 0.2s">
+                <div class="project-card glass-panel reveal" data-category="tech" style="transition-delay: 0.2s">
                     <div class="project-image">
                         <img src="assets/images/highflux.png" alt="Highflux">
                         <div class="project-overlay">
@@ -137,7 +149,7 @@
                 </div>
 
                 <!-- Project 4: Nova E-Ticaret -->
-                <div class="project-card glass-panel reveal">
+                <div class="project-card glass-panel reveal" data-category="web">
                     <div class="project-image">
                         <img src="assets/images/project_nova.png" alt="Nova E-Ticaret">
                         <div class="project-overlay">
@@ -157,7 +169,7 @@
                 </div>
 
                 <!-- Project 5: Lumina Sağlık -->
-                <div class="project-card glass-panel reveal" style="transition-delay: 0.1s">
+                <div class="project-card glass-panel reveal" data-category="tech" style="transition-delay: 0.1s">
                     <div class="project-image">
                         <img src="assets/images/project_lumina.png" alt="Lumina Sağlık">
                         <div class="project-overlay">
@@ -177,7 +189,7 @@
                 </div>
 
                 <!-- Project 6: Nexus CRM -->
-                <div class="project-card glass-panel reveal" style="transition-delay: 0.2s">
+                <div class="project-card glass-panel reveal" data-category="app" style="transition-delay: 0.2s">
                     <div class="project-image">
                         <img src="assets/images/project_nexus.png" alt="Nexus CRM">
                         <div class="project-overlay">
@@ -204,6 +216,11 @@
         </div>
     </section>
 
+    <!-- Floating Back to Top Button -->
+    <a href="#" id="backToTop" class="back-to-top" title="Sayfa Başına Dön">
+        <i class="ph ph-arrow-up"></i>
+    </a>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="container footer-container">
@@ -211,11 +228,14 @@
                 <span class="logo-icon"><i class="ph ph-code"></i></span>
                 <span class="logo-text">Alperen</span>
             </div>
-            <p class="copyright">&copy; 2026 Alperen. Tüm hakları saklıdır. <br><span style="font-size: 0.85rem; color: var(--text-secondary);">Bu bir üniversite proje ödevidir, gerçek değildir.</span></p>
+            <p class="copyright">&copy; 2026 Alperen. Tüm hakları saklıdır. <br><span style="font-size: 0.85rem; color: var(--text-secondary);">Modern Web Geliştirici Portfolyosu</span></p>
             <div class="footer-links">
                 <a href="index.html#home">Ana Sayfa</a>
                 <a href="about.html">Hakkımda</a>
+                <a href="index.html#services">Hizmetler</a>
                 <a href="projects.html">Portfolyo</a>
+                <a href="index.html#faq">S.S.S</a>
+                <a href="index.html#contact">İletişim</a>
             </div>
         </div>
     </footer>
